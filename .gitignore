@@ -1,0 +1,20 @@
+# Rust / Cargo
+target/
+**/*.rs.bk
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editors/IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Logs, local env
+*.log
+.env
+.env.*
+
+# Assets tracked by LFS (see step 5)
+# (don't ignore them if you plan to commit via LFS)

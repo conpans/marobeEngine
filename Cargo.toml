@@ -1,0 +1,20 @@
+[package]
+name = "game_engine"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+wgpu = "27"
+winit = "0.30"
+glam = "0.29"
+bytemuck = { version = "1.12", features = ["derive"] }
+pollster = "0.3"
+env_logger = "0.11"
+
+
+# NEW: Image loading
+image = "0.24" 
+
+# NEW: 3D model loading
+tobj = "4.0"
+
